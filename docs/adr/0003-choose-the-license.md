@@ -1,6 +1,6 @@
 # ADR-0003: Choose the license
 
-- **Status:** Proposed
+- **Status:** Accepted
 - **Date:** 2026-11-28
 
 ## Context
