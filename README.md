@@ -16,4 +16,4 @@ See the organization's [contributing guide](https://github.com/mate-driven/.gith
 
 ## License
 
-To be decided, in an ADR.
+[MIT](LICENSE). See [ADR-0003](docs/adr/0003-choose-the-license.md) for why.
